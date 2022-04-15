@@ -1,0 +1,1 @@
+<img src="https://github.com/FatigueDetecting/Fatigue_detecting/blob/main/assets/Sequence%20diagram.png" align="center" />

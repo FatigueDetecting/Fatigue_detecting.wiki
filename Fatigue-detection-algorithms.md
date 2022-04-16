@@ -1,6 +1,24 @@
 ### 1. Using dilib to capture facial feature points
 The Dlib library is a classic open source library for image processing. shape_predictor_68_face_landmarks.dat is a dat model library for face detection of 68 key points. Using this model library it is easy to perform face detection and make simple applications.
 ![image](https://user-images.githubusercontent.com/92716961/163670267-12324c10-7ab1-4b5d-accf-4de86fe3a6bf.png)
+
+![image](https://user-images.githubusercontent.com/92716961/163670471-86b3d807-5969-4a71-b486-a58f6d7e6173.png)
+![image](https://user-images.githubusercontent.com/92716961/163670473-0b3f6ba2-e1fb-4b6d-baac-3cb899d0262d.png)
+
+| Define             |Changes in expression        |  
+|--------------------|--------------|
+|  A = a / ESO       |Raised eyebrows and lowered eyebrows |
+|  B = b / ESO       |Frowning    |
+|  C = c / IRISDO    | Eyes open    |
+|  D = d / IRISDO    |  Eye tail drooping   |
+|  E = e / ESO       |  Inner corners of eyes parted    | 
+|  F = f / ESO       |  Eyebrows lifted   | 
+|  G = g / NSO       |  Inner corners of eyes drooping | 
+|  H = h / MNSO       |  Corners of mouth drooping    | 
+|  I = i / MNSO       |  Mouth curved down   | 
+|  J = j / MWO       |  Corner of mouth constricted towards the middle  | 
+|  K = k / MNSO       |  Mouth open   | 
+
 ### 2. Determining blinks: using the Eye Aspect Ratio (EAR)
 Each eye is represented by 6 (x, y) coordinates.
 From the work of Soukupová and Čech in their 2016 paper "Real-time eye blink detection using facial markers", the following equation can be obtained.
@@ -17,8 +35,7 @@ A threshold value for the aspect ratio can be given to determine the fatigue lev
 
 
 ### 3. Determination of yawning
-![image](https://user-images.githubusercontent.com/92716961/163670471-86b3d807-5969-4a71-b486-a58f6d7e6173.png)
-![image](https://user-images.githubusercontent.com/92716961/163670473-0b3f6ba2-e1fb-4b6d-baac-3cb899d0262d.png)
+
 
 Definition of the characteristic indicator of yawning with an open mouth
 

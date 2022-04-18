@@ -12,7 +12,7 @@ Through the design of a multi-threaded scheduler, so that the actual threads of 
 As opencv captures frames faster, and face feature point recognition is much slower than opencv captures frames, the algorithm of multi-thread scheduling class is proposed, by separating opencv capture thread::detach, and for feature point capture is automatically scheduled. A thread blocking technique is designed using buffers to block the feature point class. The class is blocked and released according to the thread scheduler, which can be run at full cpu load.
 
 
-### 3. circular buffers, due to the speed of capture and slow recognition. 
+### 3. Circular buffers, due to the speed of capture and slow recognition. 
 At the beginning of the design, I designed the buffer with a buffer length of 3 frames and emptied the buffer after each recognition, but this would cause the cpu load to rise and the recognition would not be smooth. Later, the circle--buffer technique in BOOST was used to elicit the circle_buffer buffer created by inspiration. Since MAT uses the default constructor, a matrix is generated and used by the functions provided by OpenCV (typically Mat::create() and cv::imread() ) to allocate the storage space.
 
 Buffer design:

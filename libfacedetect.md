@@ -10,3 +10,5 @@ examples/detect-image.cpp and examples/detect-camera.cpp show how to use the lib
 
 The library was trained by [libfacedetection.train](https://github.com/ShiqiYu/libfacedetection.train).
 ![image](https://user-images.githubusercontent.com/92716961/163875119-4f20fd5d-53c4-4c9e-867a-a49d5e441388.png)
+Reference:
+1. https://github.com/ShiqiYu/libfacedetection
